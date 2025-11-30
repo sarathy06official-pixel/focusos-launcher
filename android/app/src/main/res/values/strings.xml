@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">FocusOS</string>
+    <string name="title_activity_main">FocusOS</string>
+    <string name="package_name">com.focusos.launcher</string>
+    <string name="custom_url_scheme">com.focusos.launcher</string>
+    <string name="accessibility_service_description">FocusOS needs accessibility access to block distracting apps and help you stay focused. This permission allows FocusOS to detect when restricted apps are opened and redirect you back to the launcher.</string>
+</resources>
